@@ -24,6 +24,11 @@
 /* define if the compiler has hash_set */
 #define HAVE_HASH_SET 1
 
+#if defined(_MSC_VER) && _MSC_VER >= 1930
+#undef HAVE_HASH_MAP
+#undef HAVE_HASH_SET
+#endif
+
 /* define if you want to use zlib.  See readme.txt for additional
  * requirements. */
 // #define HAVE_ZLIB 1
